@@ -1,0 +1,6 @@
+{
+  "name": "ERP Didático",
+  "description": "Sistema ERP didático com 3 módulos (Produtos/Estoque, Vendas e Dashboard) integrado ao Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
